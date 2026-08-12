@@ -22,6 +22,6 @@
 ---
 
 ### 📫 Contacto / Contact
-📧 agustinruiz_r@hotmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/agustinruiztc) · 📍 Argentina · 🌎 Disponible para trabajo remoto / Available for remote work
+💼 [LinkedIn](https://www.linkedin.com/in/agustinruiztc) · 📍 Argentina · 🌎 Disponible para trabajo remoto / Available for remote work
 
 <!-- ES: Los links a los repos de vitrina funcionarán cuando los publiques con los nombres tejete-showcase y mercadolibre-stock-bot. Podés cambiar los nombres si preferís. -->
